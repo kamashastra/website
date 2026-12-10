@@ -400,7 +400,7 @@ section{scroll-margin-top:124px}
     gi = (i + GAL.length) % GAL.length;
     var g = GAL[gi], img = document.getElementById('gal-img');
     img.src = g.src; img.alt = g.alt;
-    document.getElementById('gal-cap').textContent = g.cap;
+    document.getElementById('gal-cap').innerHTML = g.cap;
     document.getElementById('gal-count').textContent = (gi + 1) + ' / ' + GAL.length;
   }
   document.querySelectorAll('[data-gal]').forEach(function (b) {
